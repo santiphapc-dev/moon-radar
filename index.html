@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Santiphap DEV — Moon Radar (เรดาร์ดวงจันทร์)</title>
+  <meta name="description" content="Moon Radar by Santiphap DEV — Offline lunar compass, live phase & tilt visualizer with 3 luxury themes and zero tracking." />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="container">
+    <nav class="nav">
+      <div class="brand">
+        <img src="assets/icon.png" alt="Moon Radar Icon" />
+        <span>Santiphap DEV</span>
+      </div>
+      <div class="nav-links">
+        <a href="#themes">Themes</a>
+        <a href="#support">Support</a>
+        <a href="privacy-policy.html">Privacy Policy</a>
+      </div>
+    </nav>
+
+    <header class="hero">
+      <div class="hero-inner">
+        <div class="badge">🌙 Moon Radar v1.6.4 · 100% Offline · Zero Tracking</div>
+        <h1>Moon Radar<br />เรดาร์ดวงจันทร์</h1>
+        <p class="subtitle">
+          แอปดูทิศและเฟสดวงจันทร์แบบออฟไลน์ 100% พร้อมเรดาร์วงกลม 3 มิติ เข็มทิศเรียลไทม์ การย้อน/เร่งเวลา ±24 ชม. และภาพพื้นผิวดวงจันทร์จริงจาก NASA SVS / LRO — <strong>ไม่มีโฆษณา ไม่เก็บข้อมูลส่วนตัว และไม่ใช้สิทธิ์อินเทอร์เน็ต</strong>
+        </p>
+        <div class="cta-row">
+          <!-- TODO: แทนที่ #play-store-link ด้วยลิงก์ Google Play Store จริงหลังแอปเผยแพร่ -->
+          <a class="btn btn-primary" href="#play-store-link">▶ Google Play (Coming Soon)</a>
+          <a class="btn" href="privacy-policy.html">🛡 Privacy Policy</a>
+          <!-- TODO: เมื่อเปิด Ko-fi / Buy Me a Coffee แล้วให้แทนที่ #support ด้วยลิงก์จริง -->
+          <a class="btn btn-coffee" href="#support">☕ Support Creator</a>
+        </div>
+        <div class="pill-list">
+          <span class="pill">No INTERNET Permission</span>
+          <span class="pill">No Ads / No Analytics</span>
+          <span class="pill">Zero External SDKs</span>
+          <span class="pill">Android API 36 Ready</span>
+        </div>
+      </div>
+    </header>
+
+    <section class="section">
+      <h2>จุดเด่นของแอป (Key Features)</h2>
+      <div class="features">
+        <div class="feat">
+          <strong>Floating 3D Polar Radar</strong>
+          <span>แสดงทิศ (Azimuth), มุมเงย (Altitude), เส้นโคจร 24 ชม., จุดขึ้น (R) และจุดตก (S) ลอยเด่นเหนือฉากหลังเต็มจอ</span>
+        </div>
+        <div class="feat">
+          <strong>Borderless NASA Moon</strong>
+          <span>ภาพดวงจันทร์จริงจาก NASA SVS / LRO (Public Domain) พร้อมเปอร์เซ็นต์ความสว่าง มุมเอียง (Tilt) อายุและระยะทาง</span>
+        </div>
+        <div class="feat">
+          <strong>Time-Travel ±24 Hours</strong>
+          <span>ลากแถบเวลาเพื่อดูตำแหน่งดวงจันทร์ล่วงหน้าหรือย้อนหลังได้ทันที พร้อม 5-Box Telemetry Strip (AZ/ALT/RISE/TRANSIT/SET)</span>
+        </div>
+        <div class="feat">
+          <strong>Touch FX &amp; Offline Privacy</strong>
+          <span>เอฟเฟกต์แตะหน้าจอฟรุ้งฟริ้งเปิด/ปิดได้ ใช้สิทธิ์ตำแหน่งเฉพาะในเครื่องเพื่อคำนวณเท่านั้น ไม่มีการส่งข้อมูลออกนอกเครื่อง</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="themes">
+      <h2>3 ธีมสุดพรีเมียม (3 Signature Themes)</h2>
+      <div class="themes">
+        <div class="theme-card">
+          <img src="assets/theme_cosmic.jpg" alt="Cosmic Futuristic Theme" loading="lazy" />
+          <div class="theme-meta">
+            <strong>Cosmic Futuristic</strong>
+            <span>ดาร์กม่วงเนบิวลา เรดาร์ม่วงนีออน &amp; ประกายเพชร 4 แฉก</span>
+          </div>
+        </div>
+        <div class="theme-card">
+          <img src="assets/theme_space_glass.jpg" alt="Space Glass Theme" loading="lazy" />
+          <div class="theme-meta">
+            <strong>Space Glass (Modern)</strong>
+            <span>ฟ้าโปร่งกระจกคริสตัล ขอบฟ้าโลกโค้ง &amp; อ่านง่ายกลางแจ้ง</span>
+          </div>
+        </div>
+        <div class="theme-card">
+          <img src="assets/theme_astronomer.jpg" alt="Astronomer Explorer Theme" loading="lazy" />
+          <div class="theme-meta">
+            <strong>Astronomer Explorer</strong>
+            <span>กระดาษพาร์ชเมนต์อบอุ่น ทองเหลืองโบราณ &amp; หอดูดาวทะเลทราย</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="support">
+      <div class="support-box">
+        <div>
+          <h2 style="margin-bottom:6px;">สนับสนุนผู้พัฒนา (Support the Creator)</h2>
+          <p style="margin:0;color:var(--muted);">
+            แอป <strong>Moon Radar</strong> ใช้งานฟรี 100% ไม่มีโฆษณา และไม่มีการเก็บข้อมูลผู้ใช้<br />
+            หากชื่นชอบผลงาน สามารถส่งกำลังใจให้ <strong>Santiphap DEV</strong> ได้ทางอีเมลด้านล่าง (เร็วๆ นี้จะเพิ่มลิงก์ Ko-fi / Buy Me a Coffee บนหน้าเว็บนี้ครับ)
+          </p>
+        </div>
+        <!-- TODO: เมื่อเปิด Ko-fi / Buy Me a Coffee แล้วให้เปลี่ยน mailto เป็นลิงก์จริง -->
+        <a class="btn btn-coffee" href="mailto:sntphp@gmail.com?subject=Support%20Moon%20Radar">✉️ ติดต่อ / สนับสนุน</a>
+      </div>
+    </section>
+
+    <section class="section">
+      <h2>ติดต่อผู้พัฒนา (Contact)</h2>
+      <p style="margin:0;">
+        Creator: <strong>Santiphap DEV</strong><br />
+        Email: <a href="mailto:sntphp@gmail.com">sntphp@gmail.com</a><br />
+        Privacy Policy: <a href="privacy-policy.html">https://santiphapc-dev.github.io/moon-radar/privacy-policy.html</a>
+      </p>
+    </section>
+
+    <footer class="footer">
+      © 2026 Santiphap DEV · Lunar Imagery Credit: NASA SVS / LRO (Public Domain)
+    </footer>
+  </div>
+</body>
+</html>
